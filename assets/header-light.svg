@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-label="Ibrahim Ahmed (Abe Ahmed) - @atbeme">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="wave-fade-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.03" />
+      <stop offset="45%" stop-color="#0f172a" stop-opacity="0.16" />
+      <stop offset="85%" stop-color="#db2777" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.04" />
+    </linearGradient>
+    <linearGradient id="fog-glow-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.08" />
+      <stop offset="60%" stop-color="#3b82f6" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="frame-clip-light">
+      <rect x="0.5" y="0.5" width="899" height="229" rx="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip-light)">
+    <rect width="900" height="230" fill="url(#bg-light)" />
+    <ellipse cx="720" cy="115" rx="260" ry="130" fill="url(#fog-glow-light)" />
+
+    <!-- Subtle architectural grid ticks -->
+    <g stroke="#d0d7de" stroke-width="0.7" opacity="0.7">
+      <line x1="48" y1="42" x2="852" y2="42" />
+      <line x1="48" y1="188" x2="852" y2="188" />
+      <line x1="540" y1="42" x2="540" y2="188" stroke-dasharray="2 5" />
+    </g>
+
+    <!-- Generative fog / inference wave contours -->
+    <g fill="none" stroke="url(#wave-fade-light)" stroke-linecap="round">
+      <path d="M 430 165 C 510 155, 565 110, 650 112 C 735 114, 795 72, 875 68" stroke-width="1.0" />
+      <path d="M 450 174 C 530 160, 585 120, 668 122 C 750 124, 808 84, 882 80" stroke-width="0.95" />
+      <path d="M 470 183 C 548 166, 602 130, 684 132 C 765 134, 820 98, 888 94" stroke-width="0.9" />
+      <path d="M 490 192 C 565 174, 618 142, 700 143 C 778 144, 830 114, 892 110" stroke-width="0.8" />
+      <path d="M 515 200 C 585 182, 636 154, 716 155 C 790 156, 840 130, 896 126" stroke-width="0.7" />
+      <path d="M 410 154 C 492 146, 550 98, 636 100 C 722 102, 782 58, 868 54" stroke-width="0.75" opacity="0.7" />
+      <path d="M 390 144 C 474 138, 535 88, 622 90 C 708 92, 770 46, 860 42" stroke-width="0.6" opacity="0.5" />
+    </g>
+
+    <!-- Fine signal nodes along crest -->
+    <g fill="#db2777" opacity="0.75">
+      <circle cx="650" cy="112" r="2.2" />
+      <circle cx="772" cy="86" r="1.6" opacity="0.55" />
+      <circle cx="568" cy="134" r="1.4" opacity="0.45" />
+    </g>
+
+    <!-- Top telemetry row -->
+    <text x="48" y="30" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4">
+      SF // 37.7749 N, 122.4194 W
+    </text>
+    <text x="852" y="30" text-anchor="end" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4">
+      @atbeme  ·  Si (14)
+    </text>
+
+    <!-- Main typography -->
+    <text x="48" y="106" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="600" letter-spacing="-1.2">
+      ibrahim ahmed<tspan dx="12" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="400" letter-spacing="0">(abe)</tspan>
+    </text>
+
+    <text x="48" y="138" fill="#24292f" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" letter-spacing="0.2">
+      cto &amp; cofounder @inference.net  |  forever @f.inc
+    </text>
+
+    <text x="48" y="164" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+      minimal harnesses · open-source models · clearing the fog
+    </text>
+
+    <!-- Bottom row -->
+    <text x="48" y="210" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+      abeahmed.com
+    </text>
+
+    <!-- Subtle minimalist Yemen architectural stripe -->
+    <g transform="translate(822, 200)">
+      <rect x="0" y="0" width="30" height="3" rx="0.5" fill="#ce1126" />
+      <rect x="0" y="4.5" width="30" height="3" rx="0.5" fill="#e2e8f0" />
+      <rect x="0" y="9" width="30" height="3" rx="0.5" fill="#1f2328" />
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="229" rx="12" fill="none" stroke="#d0d7de" stroke-width="1" />
+</svg>
