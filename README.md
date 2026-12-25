@@ -6,46 +6,35 @@
 
 <br />
 
-i like to make computers do things. 🇾🇪
+hey, i'm **ibrahim** (most people call me **abe**). 🇾🇪
 
-building [inference.net](https://inference.net/) to power the trillion-dollar inference market.
-yes thats delusional, but thats the mindset.
+i like to make computers do things. right now i'm cofounder & cto at [inference.net](https://inference.net/) trying to power a trillion-dollar inference market (yes thats delusional, but thats the mindset). forever [@f.inc](https://f.inc/).
 
-forever [@f.inc](https://f.inc/). long live open source.
+<p align="center">
+  <img src="https://media.giphy.com/media/13GIgrGdslD9oQ/giphy.gif" width="380" alt="making computers do things at 1000x speed" />
+</p>
 
 ---
 
-### what i'm shipping
+### what i'm into
 
-the models are incredible. the harnesses keep getting in the way. so i build my own.
+- **building tools that get out of the way**: fast, opinionated harnesses, clis, and open-source software when existing tooling feels bloated.
+- **deep rabbit holes**: 180+ books tracked on [abeahmed.com/books](https://www.abeahmed.com/books) across sci-fi (*three-body problem*, *dune*), david deutsch, biographies, philosophy, and startups.
+- **writing & wild bets**: essays on [writing 90% of your code with ai](https://www.abeahmed.com/blog/becoming-a-1000x-developer-part-1), [clearing the fog of life](https://www.abeahmed.com/blog/fog), [physical health](https://www.abeahmed.com/blog/my-personal-guide-to-physical-health), and [4-year prediction bets](https://www.abeahmed.com/blog/december-2024-questions-for-next-four-years) with friends (still waiting on that frank ocean album).
+- **side quests**: basketball, dotfiles, strong opinions on compilers and linters, and chasing hard problems until the wheels fall off.
 
-- **[whip](https://github.com/context-labs/whip)** - minimal coding-agent harness in go. one binary, no runtime, built for open-source models.
-- **[xagent](https://github.com/atbe/xagent)** - cross-model subagent delegation cli + mcp server so one frontier model can drive another.
+### recent builds
+
+- **[whip](https://github.com/context-labs/whip)** - fast coding-agent harness in go. one binary, built for open-source models.
+- **[xagent](https://github.com/atbe/xagent)** - cross-model subagent delegation cli + mcp server so one frontier model can steer another.
 - **[loupe](https://github.com/context-labs/loupe)** - harness- and model-agnostic ai pr reviewer that leaves real inline reviews.
-- **[1000x-developer-starter](https://github.com/atbe/atbe-1000x-developer-next-expo-starter-project)** - next.js + expo starter from the *becoming a 1000x developer with ai* series.
-- **[subhop](https://github.com/atbe/subhop)** / **[cmd-cleaner](https://github.com/atbe/cmd-cleaner)** - multi-account cli switcher and an llm file organizer.
-
-### things i scream from the mountaintops
-
-invest in:
-- linters
-- compilers
-- type checkers
-- formatters
-- the best possible test bed for your product
-
-the rest is noise. wave your hands and clear the fog.
-
-### writing & reading
-
-- [becoming a 1000x developer with ai](https://www.abeahmed.com/blog/becoming-a-1000x-developer-part-1) ([part 2](https://www.abeahmed.com/blog/becoming-a-1000x-developer-part-2), [part 3](https://www.abeahmed.com/blog/becoming-a-1000x-developer-part-3))
-- [fog](https://www.abeahmed.com/blog/fog)
-- [my personal guide to physical health](https://www.abeahmed.com/blog/my-personal-guide-to-physical-health)
-- [questions for the next 4 years](https://www.abeahmed.com/blog/december-2024-questions-for-next-four-years)
-- [180 favorite books](https://www.abeahmed.com/books) · [toolbox](https://www.abeahmed.com/toolbox)
+- **[1000x-developer-starter](https://github.com/atbe/atbe-1000x-developer-next-expo-starter-project)** - ai-native next.js + expo starter from the *1000x developer* series.
+- **[subhop](https://github.com/atbe/subhop)** & **[cmd-cleaner](https://github.com/atbe/cmd-cleaner)** - multi-account cli switcher and an llm file organizer.
 
 ---
 
-[abeahmed.com](https://www.abeahmed.com/) · [x (@atbeme)](https://x.com/atbeme) · [linkedin](https://linkedin.com/in/ibrahimabdulahmed/) · [rss](https://www.abeahmed.com/rss.xml) · [llms.txt](https://www.abeahmed.com/llms.txt)
+if you're building something ambitious, open-source pilled, or want to argue about books, basketball, or models, come say hi.
 
-<sub>ibrahim ahmed (abe ahmed) · san francisco · ENJOY!</sub>
+[abeahmed.com](https://www.abeahmed.com/) · [blog](https://www.abeahmed.com/blog) · [180 books](https://www.abeahmed.com/books) · [toolbox](https://www.abeahmed.com/toolbox) · [x (@atbeme)](https://x.com/atbeme) · [linkedin](https://linkedin.com/in/ibrahimabdulahmed/) · [rss](https://www.abeahmed.com/rss.xml) · [llms.txt](https://www.abeahmed.com/llms.txt)
+
+<sub>ibrahim ahmed (abe ahmed) · san francisco · long live open source · ENJOY!</sub>
