@@ -20,7 +20,7 @@ i like to make computers do things. right now i'm cofounder & cto at [inference.
 
 - **building tools that get out of the way**: fast, opinionated harnesses, clis, and open-source software when existing tooling feels bloated.
 - **deep rabbit holes**: 180+ books tracked on [abeahmed.com/books](https://www.abeahmed.com/books) across sci-fi (*three-body problem*, *dune*), david deutsch, biographies, philosophy, and startups.
-- **writing & wild bets**: essays on [what we're actually computing with all this compute](https://www.abeahmed.com/blog/so-what-are-we-computing), [writing 90% of your code with ai](https://www.abeahmed.com/blog/becoming-a-1000x-developer-part-1), [clearing the fog of life](https://www.abeahmed.com/blog/fog), [physical health](https://www.abeahmed.com/blog/my-personal-guide-to-physical-health), and [4-year prediction bets](https://www.abeahmed.com/blog/december-2024-questions-for-next-four-years) with friends (still waiting on that frank ocean album).
+- **writing & wild bets**: essays on [what we're actually computing with all this compute](https://www.abeahmed.com/blog/so-what-are-we-computing), [writing 90% of your code with ai](https://www.abeahmed.com/blog/becoming-a-1000x-developer-part-1), [clearing the fog of life](https://www.abeahmed.com/blog/fog), [one problem, two implementations](https://www.abeahmed.com/blog/one-problem-two-implementations), [physical health](https://www.abeahmed.com/blog/my-personal-guide-to-physical-health), and [4-year prediction bets](https://www.abeahmed.com/blog/december-2024-questions-for-next-four-years) with friends (still waiting on that frank ocean album).
 - **side quests**: basketball, dotfiles, strong opinions on compilers and linters, and chasing hard problems until the wheels fall off.
 
 ### recent builds
@@ -35,6 +35,6 @@ i like to make computers do things. right now i'm cofounder & cto at [inference.
 
 if you're building something ambitious, open-source pilled, or want to argue about books, basketball, or models, come say hi.
 
-[abeahmed.com](https://www.abeahmed.com/) · [blog](https://www.abeahmed.com/blog) · [180 books](https://www.abeahmed.com/books) · [toolbox](https://www.abeahmed.com/toolbox) · [x (@atbeme)](https://x.com/atbeme) · [linkedin](https://linkedin.com/in/ibrahimabdulahmed/) · [rss](https://www.abeahmed.com/rss.xml) · [llms.txt](https://www.abeahmed.com/llms.txt)
+[abeahmed.com](https://www.abeahmed.com/) · [blog](https://www.abeahmed.com/blog) · [projects](https://www.abeahmed.com/projects) · [llm compute calculator](https://www.abeahmed.com/tools/llm-compute-calculator) · [180 books](https://www.abeahmed.com/books) · [toolbox](https://www.abeahmed.com/toolbox) · [x (@atbeme)](https://x.com/atbeme) · [linkedin](https://linkedin.com/in/ibrahimabdulahmed/) · [rss](https://www.abeahmed.com/rss.xml) · [llms.txt](https://www.abeahmed.com/llms.txt)
 
 <sub>ibrahim ahmed (abe ahmed) · san francisco · long live open source · ENJOY!</sub>
