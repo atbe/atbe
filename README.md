@@ -20,7 +20,7 @@ i like to make computers do things. right now i'm cofounder & cto at [inference.
 
 - **building tools that get out of the way**: fast, opinionated harnesses, clis, and open-source software when existing tooling feels bloated.
 - **deep rabbit holes**: 180+ books tracked on [abeahmed.com/books](https://www.abeahmed.com/books) across sci-fi (*three-body problem*, *dune*), david deutsch, biographies, philosophy, and startups.
-- **writing & wild bets**: essays on [writing 90% of your code with ai](https://www.abeahmed.com/blog/becoming-a-1000x-developer-part-1), [clearing the fog of life](https://www.abeahmed.com/blog/fog), [physical health](https://www.abeahmed.com/blog/my-personal-guide-to-physical-health), and [4-year prediction bets](https://www.abeahmed.com/blog/december-2024-questions-for-next-four-years) with friends (still waiting on that frank ocean album).
+- **writing & wild bets**: essays on [what we're actually computing with all this compute](https://www.abeahmed.com/blog/so-what-are-we-computing), [writing 90% of your code with ai](https://www.abeahmed.com/blog/becoming-a-1000x-developer-part-1), [clearing the fog of life](https://www.abeahmed.com/blog/fog), [physical health](https://www.abeahmed.com/blog/my-personal-guide-to-physical-health), and [4-year prediction bets](https://www.abeahmed.com/blog/december-2024-questions-for-next-four-years) with friends (still waiting on that frank ocean album).
 - **side quests**: basketball, dotfiles, strong opinions on compilers and linters, and chasing hard problems until the wheels fall off.
 
 ### recent builds
